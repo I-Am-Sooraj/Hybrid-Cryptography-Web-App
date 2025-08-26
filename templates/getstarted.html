@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureShare</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <link rel="stylesheet" href="/templates/index.html">
+</head>
+<body>
+<header>
+    <div class="container">
+        <div class="logo">
+            <img src="/static/Secure Share Logo.png" alt="SecureShare Logo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#about">About Us</a></li>
+            </ul>
+        </nav>
+        <a href="/getstarted" class="cta-button">Get Started</a>
+    </div>
+</header>
+<section class="get-started">
+    <div class="container">
+        <div class="encryption-box">
+            <h2>Encrypt Text</h2>
+            <form action="/getstarted" method="post">
+                <div class="input-group">
+                    <input type="text" name="plaintext" placeholder="Enter Plain Text" required>
+                    <input type="number" name="numeric_key1" placeholder="Enter Numeric Key" required>
+                    <input type="number" name="numeric_key2" placeholder="Enter Second Numeric Key" required>
+                    <input type="text" name="alpha_key" placeholder="Enter Alphabetic Key" required>
+                    <textarea name="encryption-output" placeholder="Encrypted Text" readonly>{{ encrypted_text }}</textarea>
+                    <button type="submit" id="encrypt-btn">Encrypt</button>
+                </div>
+            </form>
+        </div>
+        <div class="decryption-box">
+            <h2>Decrypt Text</h2>
+            <form action="/decrypt" method="post">
+                <div class="input-group">
+                    <input type="text" name="ciphertext" placeholder="Enter Cipher Text" required>
+                    <input type="number" name="numeric_key3" placeholder="Enter Numeric Key" required>
+                    <input type="number" name="numeric_key4" placeholder="Enter Second Numeric Key" required>
+                    <input type="text" name="alphabetic_key2" placeholder="Enter Alphabetic Key" required>
+                    <textarea name="decryption-output" placeholder="Decrypted Text" readonly>{{ decrypted_text }}</textarea>
+                    <button type="submit" id="decrypt-btn">Decrypt</button>
+                </div>
+            
+            </form>
+        </div>
+    </div>
+</section>
+</body>
+</html>
