@@ -1,7 +1,5 @@
 # SecureShare - Hybrid Cryptography Web App
 
-![SecureShare](static/images/Secure%20Share%20Logo.png)
-
 A web application that implements hybrid cryptography using a combination of Vigenère and Polybius ciphers for enhanced text encryption and decryption.
 
 ## Features
@@ -139,11 +137,11 @@ Hybrid-Cryptography-Web-App/
 
 ## Development Team
 
-| Name                   | Role               | Student ID |
-|------------------------|--------------------|------------|
-| **Rajvardhan Thakur**  | Project Manager    | 121AX044   |
-| **Sakshi Kadam**       | Backend Developer  | 121AX049   |
-| **Sooraj Subramanian** | Frontend Developer | 121AX054   |
+| Name                   | Role               |
+|------------------------|--------------------|
+| **Rajvardhan Thakur**  | Project Manager    |
+| **Sakshi Kadam**       | Backend Developer  |
+| **Sooraj Subramanian** | Frontend Developer |
 
 ## Contributing
 
